@@ -1,4 +1,7 @@
-# 📹 CCTV Live — 24/7 Smart Cloud Surveillance App
+<div align="center">
+  <img src="app-logo.png" width="100" height="100" alt="CCTV Live Logo" style="border-radius: 22px;" />
+  <h1>📹 CCTV Live — 24/7 Smart Cloud Surveillance App</h1>
+</div>
 
 [![Release](https://img.shields.io/badge/Release-v2.0.0-red.svg)](https://github.com/rahilsk203/cctv-live-app/releases)
 [![Android](https://img.shields.io/badge/Android-7.0%2B-green.svg)](https://github.com/rahilsk203/cctv-live-app)
